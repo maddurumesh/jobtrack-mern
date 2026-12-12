@@ -154,3 +154,12 @@ npm run build
 GitHub: https://github.com/maddurumesh
 
 LinkedIn: https://www.linkedin.com/in/umesh-maddur/
+## AI-Assisted Development Experience
+
+### Activity 1: Project Architecture and Code Quality Review – CodeZero
+
+- Used CodeZero to analyze the JobTrack MERN application's frontend, backend, API architecture, database model, and error handling.
+- Identified issues involving environment configuration, API response parsing, validation, error handling, security, and scalability.
+- Independently reviewed the suggestions and improved API configuration, validation middleware, centralized error handling, date validation, and response parsing.
+- Verified the improvements through backend API testing, with 12 automated tests passing.
+- CodeZero performed analysis only and did not modify project files.
